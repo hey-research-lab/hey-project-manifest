@@ -217,6 +217,8 @@ is a remote read you ask for: exactly `https://<host>/.well-known/hey-project.js
 address checked at connect time, no redirects, 256 KB, 10 seconds. URLs inside a manifest are
 never fetched.
 
+HEY Research Lab also reviews other projects' code and reports what it finds privately first: [security credits](https://github.com/hey-research-lab#security-credits).
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). `pnpm install`, then `pnpm lint`, `pnpm typecheck`,
