@@ -19,8 +19,8 @@ known shape — a lead that readers check, not a conclusion.
 
 ## Why Robinhood Chain only
 
-HEY Research Lab researches projects on Robinhood Chain (chain id `4663`, CAIP-2 `eip155:4663`)
-and nothing else. A v1 manifest has `"chainId": 4663` and no `chains[]` list, network option or
+A v1 manifest is for a project on Robinhood Chain (chain id `4663`, CAIP-2 `eip155:4663`), HEY's
+home chain, and nothing else. It has `"chainId": 4663` and no `chains[]` list, network option or
 RPC field. Any other chain id — including the string `"4663"` — is rejected with
 `unsupported_chain`.
 
